@@ -1,0 +1,75 @@
+import i18n from "i18next";
+import { initReactI18next } from "react-i18next";
+
+i18n.use(initReactI18next).init({
+  resources: {
+    en: {
+      translation: {
+        hero_title: "Are you starving?",
+        hero_sub: "Within a few clicks, find meals that are accessible near you",
+        find_food: "Find Food",
+        delivery: "Delivery",
+        pickup: "Pickup",
+        how_it_works: "How does it work",
+        select_location: "Select location",
+        choose_order: "Choose order",
+        pay_advanced: "Pay advanced",
+        enjoy_meals: "Enjoy meals",
+        popular_items: "Popular items",
+        search_by_food: "Search by Food",
+        daily_discounts: "Daily Discounts",
+        live_tracing: "Live Tracing",
+        quick_delivery: "Quick Delivery",
+        best_deals: "Best deals Crispy Sandwiches",
+        celebrate: "Celebrate parties with Fried Chicken",
+      },
+    },
+    ru: {
+      translation: {
+        hero_title: "Ты голоден?",
+        hero_sub: "Всего за пару кликов найди еду рядом с тобой",
+        find_food: "Найти еду",
+        delivery: "Доставка",
+        pickup: "Самовывоз",
+        how_it_works: "Как это работает",
+        select_location: "Выбери локацию",
+        choose_order: "Выбери заказ",
+        pay_advanced: "Оплати заранее",
+        enjoy_meals: "Наслаждайся едой",
+        popular_items: "Популярные блюда",
+        search_by_food: "Искать по еде",
+        daily_discounts: "Ежедневные скидки",
+        live_tracing: "Живое отслеживание",
+        quick_delivery: "Быстрая доставка",
+        best_deals: "Лучшие предложения: сэндвичи",
+        celebrate: "Отмечай вечеринки с курицей",
+      },
+    },
+    uz: {
+      translation: {
+        hero_title: "Och qoldingizmi?",
+        hero_sub: "Bir necha bosish orqali yaqin atrofdagi ovqatlarni toping",
+        find_food: "Ovqat topish",
+        delivery: "Yetkazib berish",
+        pickup: "Olib ketish",
+        how_it_works: "Qanday ishlaydi",
+        select_location: "Joyni tanlang",
+        choose_order: "Buyurtma tanlang",
+        pay_advanced: "Oldindan to'lov",
+        enjoy_meals: "Ovqatdan rohatlaning",
+        popular_items: "Ommabop taomlar",
+        search_by_food: "Taom bo'yicha qidiring",
+        daily_discounts: "Kunlik chegirmalar",
+        live_tracing: "Jonli kuzatish",
+        quick_delivery: "Tez yetkazib berish",
+        best_deals: "Eng yaxshi takliflar: sendvichlar",
+        celebrate: "Qovurilgan tovuq bilan bayram qiling",
+      },
+    },
+  },
+  lng: "en",
+  fallbackLng: "en",
+  interpolation: { escapeValue: false },
+});
+
+export default i18n;
